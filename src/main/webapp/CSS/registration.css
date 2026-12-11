@@ -1,0 +1,8 @@
+@charset "ISO-UTF-8";
+body {
+    background: #eef2f3;
+}
+.card {
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}

@@ -1,0 +1,58 @@
+@charset "ISO-UTF-8";
+ body {
+            background: linear-gradient(135deg, #eef7f1, #f9fcfa);
+            font-family: Arial, sans-serif;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: #2f6b3f;
+        }
+
+        .navbar-brand,
+        .nav-link {
+            color: #fff !important;
+            font-weight: 500;
+        }
+
+        .nav-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Search Card */
+        .search-card {
+            background: #ffffff;
+            border-radius: 18px;
+            padding: 40px;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+            transition: transform 0.3s ease;
+        }
+
+        .search-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .search-icon {
+            font-size: 60px;
+            color: #2f6b3f;
+        }
+
+        .page-title {
+            color: #2f6b3f;
+            font-weight: 700;
+        }
+
+        .form-label {
+            font-weight: 600;
+        }
+
+        .btn-search {
+            background-color: #2f6b3f;
+            border: none;
+            padding: 10px 35px;
+            font-size: 16px;
+        }
+
+        .btn-search:hover {
+            background-color: #245430;
+        }

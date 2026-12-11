@@ -1,0 +1,38 @@
+@charset "ISO-UTF-8";
+ body {
+        background: linear-gradient(to right, #e6f7ff, #ffffff);
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    .card-box {
+        margin-top: 40px;
+        padding: 25px;
+        border-radius: 15px;
+        background: #fff;
+        box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+        text-align: center;
+        color: #0d6efd;
+        margin-bottom: 20px;
+    }
+
+    .table th {
+        background-color: #0d6efd;
+        color: white;
+        font-size: 14px;
+    }
+
+    .table td {
+        font-size: 13px;
+    }
+
+    .table-hover tbody tr:hover {
+        background-color: #eef5ff;
+        transition: 0.3s;
+    }
+
+    .table-container {
+        overflow-x: auto;  /* for mobile scroll */
+    }

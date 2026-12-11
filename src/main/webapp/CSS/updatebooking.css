@@ -1,0 +1,53 @@
+@charset "ISO-UTF-8";
+body {
+            background: linear-gradient(135deg, #eaf6ee, #f7fbf8);
+            font-family: Arial, sans-serif;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: #2f6b3f;
+        }
+
+        .navbar-brand,
+        .nav-link {
+            color: #fff !important;
+            font-weight: 500;
+        }
+
+        .nav-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Update Card */
+        .update-card {
+            background: #ffffff;
+            border-radius: 14px;
+            padding: 35px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+            transition: transform 0.3s;
+        }
+
+        .update-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .update-icon {
+            font-size: 55px;
+            color: #2f6b3f;
+        }
+
+        .form-label {
+            font-weight: 600;
+        }
+
+        .btn-find {
+            background-color: #2f6b3f;
+            border: none;
+            padding: 10px 35px;
+            font-size: 16px;
+        }
+
+        .btn-find:hover {
+            background-color: #245430;
+        }

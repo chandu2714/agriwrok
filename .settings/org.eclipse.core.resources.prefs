@@ -1,0 +1,16 @@
+eclipse.preferences.version=1
+encoding//src/main/webapp/WEB-INF/viewbookingsjsp.jsp=UTF-8
+encoding//src/main/webapp/book_vendor.jsp=UTF-8
+encoding//src/main/webapp/delete_vendor_controler.jsp=UTF-8
+encoding//src/main/webapp/farmer_home.jsp=UTF-8
+encoding//src/main/webapp/home.jsp=UTF-8
+encoding//src/main/webapp/login_controler.jsp=UTF-8
+encoding//src/main/webapp/update_my_profile.jsp=UTF-8
+encoding//src/main/webapp/update_vendor_profile.jsp=UTF-8
+encoding//src/main/webapp/updatefarmer_controler.jsp=UTF-8
+encoding//src/main/webapp/vendor_home.jsp=UTF-8
+encoding//src/main/webapp/view_my_profile.jsp=UTF-8
+encoding//src/main/webapp/view_vendor_profile.jsp=UTF-8
+encoding//src/main/webapp/view_vendor_profile_farmer.jsp=UTF-8
+encoding//src/main/webapp/viewall_vendors.jsp=UTF-8
+encoding/<project>=UTF-8

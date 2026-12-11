@@ -1,0 +1,43 @@
+@charset "ISO-UTF-8";
+body {
+    background-color: #f4f7f6;
+}
+
+/* Navbar */
+.navbar {
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(to right, #28a745, #20c997);
+    color: white;
+    padding: 40px;
+}
+
+/* Cards */
+.card-box {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+.card-box:hover {
+    transform: translateY(-5px);
+}
+
+.icon {
+    font-size: 30px;
+    color: green;
+}
+
+/* Footer */
+footer {
+    margin-top: 50px;
+    padding: 15px;
+    text-align: center;
+    background: #198754;
+    color: white;
+}

@@ -1,0 +1,64 @@
+@charset "ISO-UTF-8";
+ body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #f1f6f2;
+        }
+
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 1.4rem;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(to right, #2e7d32, #66bb6a);
+            color: white;
+            padding: 40px 20px;
+            border-radius: 0 0 30px 30px;
+        }
+
+        .hero h2 {
+            font-weight: 700;
+        }
+
+        /* Dashboard Cards */
+        .stat-card {
+            background: #ffffff;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .stat-icon {
+            font-size: 2.5rem;
+            color: #2e7d32;
+        }
+
+        .stat-title {
+            font-weight: 600;
+            color: #555;
+        }
+
+        .stat-value {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #2e7d32;
+        }
+
+        .admin-email {
+            font-weight: 600;
+        }
+
+        footer {
+            background: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            margin-top: 50px;
+        }  
+                

@@ -1,0 +1,42 @@
+@charset "ISO-UTF-8";
+body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #f1f6f2;
+        }
+
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 1.4rem;
+        }
+
+        .page-header {
+            background: linear-gradient(to right, #c62828, #ef5350);
+            color: #fff;
+            padding: 35px 20px;
+            border-radius: 0 0 30px 30px;
+            text-align: center;
+        }
+
+        .delete-card {
+            background: #ffffff;
+            border-radius: 18px;
+            padding: 35px;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+        }
+
+        .form-label {
+            font-weight: 600;
+        }
+
+        .btn-danger {
+            padding: 10px 35px;
+            font-weight: 600;
+        }
+
+        footer {
+            background: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            margin-top: 60px;
+        }

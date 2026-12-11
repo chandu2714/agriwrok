@@ -1,0 +1,23 @@
+@charset "ISO-UTF-8";
+ body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+            url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854');
+            background-size: cover;
+            background-position: center;
+            min-height: 100vh;
+        }
+
+        .login-card {
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .brand {
+            color: #1b5e20;
+            font-weight: bold;
+        }
+
+        
+       

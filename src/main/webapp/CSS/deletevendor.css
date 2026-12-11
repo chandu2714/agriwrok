@@ -1,0 +1,41 @@
+@charset "ISO-UTF-8";
+body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f1f6f2;
+        }
+
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 1.4rem;
+        }
+
+        .page-header {
+            background: linear-gradient(to right, #c62828, #ef5350);
+            color: white;
+            padding: 30px;
+            border-radius: 0 0 25px 25px;
+        }
+
+        .form-card {
+            background: #ffffff;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+        }
+
+        .form-label {
+            font-weight: 600;
+        }
+
+        .warning-text {
+            font-size: 0.9rem;
+            color: #c62828;
+        }
+
+        footer {
+            background: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            margin-top: 50px;
+        }

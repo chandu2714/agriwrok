@@ -1,0 +1,38 @@
+@charset "UTF-8";
+body {
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+            url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 110px 0;
+        }
+
+        .hero-section h1 {
+            font-size: 3rem;
+            font-weight: 700;
+        }
+
+        .section-padding {
+            padding: 60px 0;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1b5e20;
+            color: #fff;
+        }
+
+        footer a {
+            color: #c8e6c9;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }

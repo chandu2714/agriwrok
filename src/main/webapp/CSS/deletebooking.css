@@ -1,0 +1,58 @@
+@charset "ISO-UTF-8";
+body {
+            background: linear-gradient(135deg, #eef7f1, #f9fcfa);
+            font-family: Arial, sans-serif;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: #2f6b3f;
+        }
+
+        .navbar-brand,
+        .nav-link {
+            color: #fff !important;
+            font-weight: 500;
+        }
+
+        .nav-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Card */
+        .delete-card {
+            background: #ffffff;
+            border-radius: 18px;
+            padding: 45px;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+            transition: transform 0.3s ease;
+        }
+
+        .delete-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .page-title {
+            color: #b02a37;
+            font-weight: 700;
+        }
+
+        .form-label {
+            font-weight: 600;
+        }
+
+        .delete-icon {
+            font-size: 60px;
+            color: #b02a37;
+        }
+
+        .btn-delete {
+            background-color: #b02a37;
+            border: none;
+            padding: 10px 35px;
+            font-size: 16px;
+        }
+
+        .btn-delete:hover {
+            background-color: #8c1d29;
+        }

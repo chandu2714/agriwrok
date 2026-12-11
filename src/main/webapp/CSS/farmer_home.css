@@ -1,0 +1,52 @@
+@charset "ISO-UTF-8";
+body {
+    background-color: #f5f7f6;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #198754;
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(to right, #198754, #28a745);
+    color: white;
+    padding: 30px;
+}
+
+/* Cards */
+.stat-card {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.stat-icon i {
+    font-size: 30px;
+    color: #198754;
+}
+
+.stat-title {
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.btn-custom {
+    border-radius: 20px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    background: #198754;
+    color: white;
+}
+
